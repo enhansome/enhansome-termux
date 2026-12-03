@@ -71,11 +71,11 @@
             "id": 37346186,
             "language": "Shell",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T19:39:28Z",
-            "open_issues": 1098,
+            "last_commit": "2026-12-03T00:48:20Z",
+            "open_issues": 1106,
             "owner": "termux",
             "repo": "termux-packages",
-            "stars": 17495,
+            "stars": 17502,
             "topics": [
               "android",
               "hacktoberfest",
@@ -267,7 +267,7 @@
             "open_issues": 72,
             "owner": "carpedm20",
             "repo": "awesome-hacking",
-            "stars": 17623,
+            "stars": 17631,
             "topics": [
               "awesome",
               "hacking"
@@ -291,7 +291,7 @@
             "open_issues": 67,
             "owner": "may215",
             "repo": "awesome-termux-hacking",
-            "stars": 4980,
+            "stars": 4984,
             "topics": [
               "android",
               "awesome-list",
@@ -320,7 +320,7 @@
             "open_issues": 2,
             "owner": "T4P4N",
             "repo": "Awesome-Termux",
-            "stars": 651,
+            "stars": 652,
             "topics": [
               "awesome-list",
               "awesome-termux",
@@ -336,7 +336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:49:14.784Z",
+    "last_updated": "2026-12-03T00:58:30.808Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome things related to Termux",
@@ -348,7 +348,7 @@
       "open_issues": 1,
       "owner": "adrianogil",
       "repo": "awesome-termux",
-      "stars": 275,
+      "stars": 276,
       "topics": [
         "android",
         "awesome-list",
